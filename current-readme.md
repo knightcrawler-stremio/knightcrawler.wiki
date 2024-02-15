@@ -1,22 +1,3 @@
-## Using
-
-The project is shipped as an all-in-one solution. The initial configuration is designed for hosting only on your local network. If you want it to be accessible from outside of your local network, please see [not yet available]()
-
-### Download Docker and Docker Compose v2
-
-Download and install [Docker Compose](https://docs.docker.com/compose/install/), bundled with [Docker Desktop](https://docs.docker.com/desktop/) or, if using Linux, you can install [Docker Engine](https://docs.docker.com/engine/install/) and the [Docker Compose Plugin.](https://docs.docker.com/compose/install/linux/)
-
-### Environment Setup
-
-Before running the project, you need to set up the environment variables. Copy the `.env.example` file to `.env`:
-
-```sh
-cd deployment/docker
-cp .env.example .env
-```
-
-Then set any of the values you wouldd like to customize.
-
 #### Optional Configuration Changes
 
 > [!WARNING]
